@@ -1,0 +1,4 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]>=4.13
+python-dotenv
